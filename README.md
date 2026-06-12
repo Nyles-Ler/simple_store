@@ -1,24 +1,84 @@
-# README
+# Simple Store
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Simple Store is a Ruby on Rails web application that displays products and categories loaded from a CSV file using ActiveRecord associations.
 
-Things you may want to cover:
+---
 
-* Ruby version
+## Features
 
-* System dependencies
+- Product index page
+- Individual product show pages
+- Product/category associations
+- CSV database seeding
+- ActiveRecord validations
+- Faker-generated data
+- Basic CSS styling
 
-* Configuration
+---
 
-* Database creation
+## Technologies Used
 
-* Database initialization
+- Ruby on Rails
+- SQLite3
+- ActiveRecord
+- Faker
+- CSV
 
-* How to run the test suite
+---
 
-* Services (job queues, cache servers, search engines, etc.)
+## Screenshots
 
-* Deployment instructions
+### Products Page
 
-* ...
+![Products Page](screenshots/products-page.png)
+
+### Product Details Page
+
+![Product Details](screenshots/product-show-page.png)
+
+---
+
+## Setup Instructions
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Nyles-Ler/simple_store.git
+```
+
+### Navigate into the project folder
+
+```bash
+cd simple_store
+```
+
+### Install dependencies
+
+```bash
+bundle install
+```
+
+### Set up the database
+
+```bash
+rails db:migrate
+rails db:seed
+```
+
+### Start the Rails server
+
+```bash
+rails server
+```
+
+### Open in browser
+
+```text
+http://localhost:3000/products
+```
+
+---
+
+## Author
+
+Jordan Lerat
