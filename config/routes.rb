@@ -1,7 +1,7 @@
 Rails.application.routes.draw do
-  # Route for products index
+  # Display all products on the homepage
   get "products", to: "products#index"
 
-  # Route for product show
+  # Display a single product by ID
   get "/products/:id", to: "products#show", as: "product"
 end
