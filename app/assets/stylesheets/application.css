@@ -13,3 +13,36 @@
  *= require_tree .
  *= require_self
  */
+
+ body {
+   font-family: Arial, sans-serif;
+   margin: 20px;
+   background-color: #eaeaea;
+ }
+
+ h1 {
+   color: #333;
+ }
+
+  ul {
+    list-style-type: none;
+    padding: 0;
+  }
+
+  li, p {
+    background: white;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+  }
+
+  a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+  }
+
+  a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+  }
